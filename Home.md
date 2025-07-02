@@ -8,11 +8,9 @@
 GitHub上のリポジトリからローカルにコピーします。
 
 ```bash
-git clone https://github.com/your-team/your-repo.git
-cd your-repo
+git clone https://github.com/okumura521/stamp_memo_web.git
+cd stamp_memo
 ```
-
-![image](https://github.com/user-attachments/assets/920de2a4-f0a3-4ffd-924d-edba7f8ade45)
 ---
 
 ## 📄 2. 必要な依存関係をインストール
@@ -22,9 +20,6 @@ cd your-repo
 ```bash
 npm install
 ```
-
-📸 **スクリーンショット例**：  
-READMEのセットアップ手順と、依存関係をインストールしているターミナル画面。
 
 ---
 
@@ -37,10 +32,8 @@ READMEのセットアップ手順と、依存関係をインストールして�
 ```bash
 npm run dev
 ```
-
-📸 **スクリーンショット例**：  
-アプリが起動しているターミナル、またはブラウザで表示されている画面。
-
+📸
+![image](https://github.com/user-attachments/assets/881fdb97-37d0-47c9-8e68-923c8607364f)
 ---
 
 ## 🌿 4. 開発用ブランチを作成する
