@@ -12,9 +12,7 @@ git clone https://github.com/your-team/your-repo.git
 cd your-repo
 ```
 
-📸 **スクリーンショット例**：  
-GitHubのリポジトリページで「Code」→「HTTPS」URLをコピーする画面。
-
+![image](https://github.com/user-attachments/assets/920de2a4-f0a3-4ffd-924d-edba7f8ade45)
 ---
 
 ## 📄 2. 必要な依存関係をインストール
