@@ -126,6 +126,7 @@ PRに再度コミットが追加された様子。
 ## 👀 11. サーバー反映
 
 【コマンド】npm run build     # 本番用の dist フォルダを生成
+
 【コマンド】firebase deploy   # Firebase にアップロードして公開！
 
 
