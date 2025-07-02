@@ -42,36 +42,19 @@ npm run dev
 git checkout -b feature/your-feature-name
 ```
 
-📸 **スクリーンショット例**：  
-`git branch` で現在のブランチが表示されている画面。
-
 ---
 
 ## ✏️ 5. コードを修正する
 
 任意のエディタでコードを編集します。変更は小さく、意味のある単位で行いましょう。
 
-📸 **スクリーンショット例**：  
-VSCodeや他のエディタでコードを編集している画面。
-
 ---
 
-## ✅ 6. 動作確認・静的解析（lint）を行う
-
-修正後、再度アプリを起動して動作確認を行います。加えて、静的解析ツール（Linter）を使ってコードの品質をチェックします。
-
-例（汎用的なlintコマンド）：
+## ✅ 6. 動作確認を行う
 
 ```bash
-npm run lint
-# または
-flake8 .
-# または
-cargo clippy
+npm run dev
 ```
-
-📸 **スクリーンショット例**：  
-Lint結果が表示されているターミナル画面。
 
 ---
 
@@ -83,18 +66,12 @@ git commit -m "Fix: 修正内容を簡潔に記述"
 git push origin feature/your-feature-name
 ```
 
-📸 **スクリーンショット例**：  
-ターミナルでコミット＆プッシュしている様子。
-
 ---
 
 ## 🔁 8. Pull Request（PR）を作成する
 
 GitHub上で「Compare & pull request」ボタンをクリックし、PRを作成します。レビュワーを指定し、変更内容を簡潔に説明します。
 
-📸 **スクリーンショット例**：  
-GitHubのPR作成画面。
-![image](https://github.com/user-attachments/assets/d3e4dacc-f5c6-434e-8190-b387536063d5)
 
 ---
 
@@ -110,10 +87,6 @@ GitHubのPR作成画面。
 git fetch origin
 git checkout feature/your-feature-name
 ```
-
-📸 **スクリーンショット例**：  
-PR画面でコメントやApproveをする様子。
-
 ---
 
 ## 🔀 10. マージ or 修正対応
@@ -150,11 +123,11 @@ PRに再度コミットが追加された様子。
 
 ---
 
-## 📌 補足
+## 👀 11. サーバー反映
 
-- ブランチ名は `feature/`, `fix/`, `hotfix/` などで始めると管理しやすくなります。
-- LintやテストはCI（GitHub Actionsなど）で自動化するのがおすすめです。
-- PRテンプレートを用意するとレビューがスムーズになります。
+【コマンド】npm run build     # 本番用の dist フォルダを生成
+【コマンド】firebase deploy   # Firebase にアップロードして公開！
+
 
 ---
 
