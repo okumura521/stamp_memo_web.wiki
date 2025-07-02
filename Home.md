@@ -17,17 +17,9 @@ GitHubのリポジトリページで「Code」→「HTTPS」URLをコピーす�
 
 ---
 
-## 📄 2. READMEに従って、必要な依存関係をインストール
+## 📄 2. 必要な依存関係をインストール
 
-プロジェクトの `README.md` に記載された手順に従い、必要なライブラリやツールをインストールします。
-
-例（Pythonの場合）：
-
-```bash
-pip install -r requirements.txt
-```
-
-例（Node.jsの場合）：
+# 依存パッケージをインストール
 
 ```bash
 npm install
@@ -45,9 +37,7 @@ READMEのセットアップ手順と、依存関係をインストールして�
 例：
 
 ```bash
-python main.py
-# または
-npm start
+npm run dev
 ```
 
 📸 **スクリーンショット例**：  
