@@ -82,7 +82,6 @@ GitHub上で「Compare & pull request」ボタンをクリックし、PRを作�
 
 - コードの可読性・保守性
 - 動作確認（ローカルでブランチをチェックアウトして動かす）
-- Lintやテストの結果
 
 ```bash
 git fetch origin
@@ -103,8 +102,7 @@ git merge feature/your-feature-name
 git push origin main
 ```
 
-📸 **スクリーンショット例**：  
-GitHubで「Merge pull request」ボタンを押す画面。
+![image](https://github.com/user-attachments/assets/38d9df8c-8da1-4b0e-b694-b14b4ede4e74)
 
 ---
 
