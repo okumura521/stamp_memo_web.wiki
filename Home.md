@@ -72,6 +72,7 @@ git push origin feature/your-feature-name
 
 GitHub上で「Compare & pull request」ボタンをクリックし、PRを作成します。レビュワーを指定し、変更内容を簡潔に説明します。
 
+![image](https://github.com/user-attachments/assets/ff201231-b1a6-4504-a616-afe44d1b18fd)
 
 ---
 
