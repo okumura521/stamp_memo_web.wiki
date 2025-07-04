@@ -68,7 +68,7 @@ git push origin feature/your-feature-name
 
 ---
 
-## 🔁 8. Pull Request（PR）を作成する
+## 🔁 8. Pull Requestを作成する
 
 GitHub上で「Compare & pull request」ボタンをクリックし、PRを作成します。レビュワーを指定し、変更内容を簡潔に説明します。
 
@@ -80,7 +80,8 @@ GitHub上で「Compare & pull request」ボタンをクリックし、PRを作�
 
 レビュワーは以下を確認します：
 
-- コードの可読性・保守性
+- fetch origin　で最新のブランチ情報を取得
+- checkout　でデータ取得
 - 動作確認（ローカルでブランチをチェックアウトして動かす）
 
 ```bash
@@ -93,13 +94,11 @@ git checkout feature/your-feature-name
 
 ### ✅ OKの場合
 
-PRがApproveされたら、`main`ブランチにマージします。
+Pull RequestがApproveされたら、`main`ブランチにマージします。
 
 ```bash
 git checkout main
 git pull origin main
-git merge feature/your-feature-name
-git push origin main
 ```
 
 ![image](https://github.com/user-attachments/assets/38d9df8c-8da1-4b0e-b694-b14b4ede4e74)
@@ -116,9 +115,6 @@ git add .
 git commit -m "Fix: レビュー指摘対応"
 git push origin feature/your-feature-name
 ```
-
-📸 **スクリーンショット例**：  
-PRに再度コミットが追加された様子。
 
 ---
 
