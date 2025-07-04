@@ -93,8 +93,8 @@ git checkout feature/your-feature-name
 ## 🔀 10. マージ or 修正対応
 
 ### ✅ OKの場合
-
-Pull RequestがApproveされたら、`main`ブランチにマージします。
+Git上でマージ実行
+PC側では、下記コマンドで、最新のmain情報に更新
 
 ```bash
 git checkout main
